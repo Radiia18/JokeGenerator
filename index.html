@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joke Generator</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="bunny_cupcake.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Joke Generator</h1>
+    <p class="subtitle">A fresh joke from the API every time</p>
+
+    <section class="card" aria-live="polite">
+      <p id="counter" class="counter"></p>
+      <p id="setup" class="setup">Press “Next” to get a joke</p>
+      <p id="delivery" class="delivery"></p>
+    </section>
+
+    <div class="row">
+      <button id="prevBtn" class="btn" disabled>← Previous</button>
+      <button id="nextBtn" class="btn btn-main">Next →</button>
+    </div>
+
+    <div class="row">
+      <button id="favBtn" class="btn btn-soft" disabled>♡ Add to favorites</button>
+      <button id="copyBtn" class="btn btn-soft" disabled>Copy</button>
+    </div>
+
+    <p id="toast" class="toast" role="status"></p>
+
+    <section class="favorites">
+      <h2>Favorites</h2>
+      <ul id="favList"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
